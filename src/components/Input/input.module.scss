@@ -1,0 +1,41 @@
+.input {
+  &__wrapper {
+    position: relative;
+    display: inline-block;
+    width: 250px;
+  }
+
+  &__field {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.2s;
+
+    &:focus {
+      border-color: #007bff;
+    }
+  }
+
+  &__button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    right: 0;
+
+    &:focus {
+      outline: none;
+    }
+  }
+
+  &__image {
+    width: 20px;
+    height: 20px;
+  }
+}

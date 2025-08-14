@@ -2,20 +2,20 @@
 
 ### Storybook
 
-![Storybook UI] (/screenshots/storybook.png)
+![Storybook UI](/screenshots/storybook.png)
 
 ### Input
 
-![Input clearable] (/screenshots/input-clearable.png)
-![Input password] (/screenshots/input-password-invisible.png)
-![Input password visible] (/screenshots/input-password.png)
+![Input clearable](/screenshots/input-clearable.png)
+![Input password](/screenshots/input-password-invisible.png)
+![Input password visible](/screenshots/input-password.png)
 
 ### Toast
 
-![Toast success] (/screenshots/toast-success.png)
-![Toast warning] (/screenshots/toast-warnin.png)
+![Toast success](/screenshots/toast-success.png)
+![Toast warning](/screenshots/toast-warning.png)
 
 ### Sidebar
 
-![Sidebar one level] (/screenshots/sidebar-one-level.png)
-![Sidebar two levels] (/screenshots/sidebar-two-levels.png)
+![Sidebar one level](/screenshots/sidebar-one-level.png)
+![Sidebar two levels](/screenshots/sidebar-two-levels.png)
